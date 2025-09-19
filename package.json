@@ -18,10 +18,17 @@
   "devDependencies": {
     "nodemon": "^3.1.10"
   },
+<<<<<<< HEAD
 "scripts": {
   "dev": "node src/server.js",
   "start": "node src/server.js",
   "vercel-build": "echo 'Build completed'"
 }
 
+=======
+ "scripts": {
+  "dev": "nodemon src/server.js",
+  "start": "node src/server.js"
+}
+>>>>>>> cf8ea923b38a710c0638a5b3e079dd658210ed7e
 }
